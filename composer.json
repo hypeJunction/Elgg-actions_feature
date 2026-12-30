@@ -1,6 +1,5 @@
 {
     "name": "hypejunction/actions_feature",
-    "version": "4.0.0",
     "type": "elgg-plugin",
     "description": "API for featuring items",
     "homepage": "https://github.com/hypeJunction/Elgg-actions_feature",
